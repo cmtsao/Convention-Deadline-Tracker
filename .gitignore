@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.tmp/
+node_modules/
+dist/
+.env
+__pycache__/
+notes.tmp
+/setup-notes.local.md

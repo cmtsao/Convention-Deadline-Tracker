@@ -1,0 +1,24 @@
+[{
+  "id": "anime-nyc",
+  "name": "Anime NYC",
+  "region": "Northeast US",
+  "city": "New York, NY",
+  "type": ["Anime"],
+  "alley_url": "https://animenyc.com/applications/artist-alley/",
+  "bsky_did": "did:plc:rnisphwtk7hqal4ey76o22fp",
+  "bsky_actor": "animenyc.bsky.social",
+  "current_cycle": {
+    "year": 2027,
+    "status": "closed",
+    "open_date": null,
+    "close_date": null,
+    "timezone": "ET",
+    "selection_type": null,
+    "table_price_usd": null,
+    "source_url": null,
+    "source_snippet": null,
+    "confidence": null,
+    "last_verified": null
+  },
+  "historical_cycles": []
+}]

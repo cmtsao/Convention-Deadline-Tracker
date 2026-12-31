@@ -1,0 +1,12 @@
+name = "alley-feedback"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+keep_vars = true # Preserve SITE_ORIGIN configured in the dashboard.
+
+[[ratelimits]]
+name = "FEEDBACK_LIMITER"
+namespace_id = "1001"
+
+[ratelimits.simple]
+limit = 5
+period = 60
